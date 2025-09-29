@@ -1,0 +1,31 @@
+# Environment variables
+.env
+.env.local
+
+# Docker
+**/.dockerignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+nginx/logs/
+
+# Dependencies
+**/node_modules/
+**/target/
+
+# Build
+**/build/
+**/dist/
+
+# Database
+postgres_data/
+pgadmin_data/
